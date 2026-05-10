@@ -2,6 +2,9 @@
 name = "ds-project-networksecurity-krishnaik"
 version = "0.1.0"
 requires-python = ">=3.13"
+authors = [
+    { name = "Madhu Dadi" },
+]
 dependencies = [
     "certifi>=2026.4.22",
     "dagshub>=0.7.0",
@@ -14,5 +17,6 @@ dependencies = [
     "python-dotenv>=1.2.2",
     "python-multipart>=0.0.27",
     "scikit-learn>=1.8.0",
+    "setuptools>=82.0.1",
     "uvicorn>=0.46.0",
 ]
